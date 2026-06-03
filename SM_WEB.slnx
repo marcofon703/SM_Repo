@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="SM_API/SM_API.csproj" Id="451fa8bb-f5a3-4165-8809-5f71e64fc0c4" />
+  <Project Path="SM_WEB/SM_WEB.csproj" />
+</Solution>
